@@ -16,6 +16,11 @@ First, we need to install a virtualiser. This will handle the actual running of 
 
 We then need to install vagrant from the website. Vagrant will need to be added to your PATH (it may do this automatically in the installer) for the commands to work globally.
 
+### RSA Keys
+If you haven't already, you will need to generate a pair of RSA keys at have them in the `.ssh` folder. [See here for details.](https://stackoverflow.com/questions/44463987/homestead-installation) 
+
+Let me know if any issues with this part arise when you go through this.
+
 ### Installing Homestead
 Create a directory in your home folder `~` called Homestead. Navigate to this directory. It should look something like `~/Homestead`. 
 
@@ -104,7 +109,6 @@ From here, you can experiment and play around with Laravel and see what happens.
 The main things to note are that Laravel uses a templating system with a framework called Blade. These are essentially html where you can do things such as replace the content of tags with variables that you pass in via PHP. Think about if we wanted to show the current logged in username in the top right corner, we can pass it into the template and render it serverside. (We could discuss rendering things client side however this may be a lot of work for the amount of content we have and the payoff.) You can find these files in `resource/views`.
 
 An important folder is the `routes` folder. Inside here you will see a file called `web.php`. You can see two routes defined: `/` and `/main`. If you navigate to these (`192.168.10.10/main`) you will see that each route fires the function that defines it (oddly worded but I hope you understand). In this case, we return a view respectively.
-
 
 
 
